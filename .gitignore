@@ -1,0 +1,9 @@
+.venv/
+vendor/
+weights/
+__pycache__/
+*.mp3
+*.report.json
+.gemini_key*
+*.key
+.env

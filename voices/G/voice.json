@@ -1,0 +1,12 @@
+{
+ "engine": "breeze",
+ "ref_audio": "ref.wav",
+ "ref_text": "ref.txt",
+ "cfg": 2.0,
+ "fix_breaths": true,
+ "tries": 4,
+ "loudness_lufs": -21.4,
+ "designed_from": "A warm, mature male narrator in his fifties with a rich, resonant baritone and a clear standard British accent. Calm, intelligent, quietly engaged delivery, like a seasoned audiobook reader of popular-science books.",
+ "design_seed": 3,
+ "design_cfg": 4.0
+}

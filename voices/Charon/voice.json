@@ -1,0 +1,10 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Charon",
+ "style": "Narrate in a calm, warm, unhurried audiobook voice:",
+ "max_words": 1100,
+ "fix_breaths": false,
+ "tries": 2,
+ "loudness_lufs": -21.4
+}

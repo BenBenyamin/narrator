@@ -1,0 +1,4 @@
+soxr
+jiwer
+num2words
+imageio-ffmpeg

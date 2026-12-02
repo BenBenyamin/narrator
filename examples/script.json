@@ -1,0 +1,17 @@
+{
+ "paragraphs": [
+  {
+   "say": "Chapter one. The tide pool.",
+   "dir": "Announcing a new section, clear and unhurried."
+  },
+  {
+   "say": "At low tide, a single rock pool can hold more kinds of life than a city park. Crabs, snails, and anemones share it with billions of microbes that nobody sees.",
+   "dir": "Calm, engaged storytelling, natural rise and fall."
+  },
+  {
+   "say": "Some of those microbes have lived in the same pools for over ten thousand years.",
+   "check": "Some of those microbes have lived in the same pools for over 10000 years.",
+   "dir": "Warm, informative."
+  }
+ ]
+}

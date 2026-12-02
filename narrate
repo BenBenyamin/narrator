@@ -1,0 +1,9 @@
+#!/bin/bash
+# Runs the narrator. With systemd, it runs RAM-capped so a model load can't trigger the kernel OOM killer
+# (set NARRATOR_MEM to change the cap, NARRATOR_NOCAP=1 to skip it).
+D="$(dirname "$(readlink -f "$0")")"
+CMD=("$D/.venv/bin/python" "$D/narrator/cli.py" "$@")
+if [ -z "$NARRATOR_NOCAP" ] && systemd-run --user --scope -q true 2>/dev/null; then
+  exec systemd-run --user --scope -q -p MemoryMax="${NARRATOR_MEM:-11G}" -p MemorySwapMax=0 "${CMD[@]}"
+fi
+exec "${CMD[@]}"
